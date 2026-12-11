@@ -978,7 +978,38 @@ click inside Space DVD、boom！！ pulled ２ ur page〜 how cute is that〜！
 &lt;!-- &lt;/a&gt; --&gt;
 &lt;p&gt;&lt;strong&gt;Out of stock.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.instagram.com/tea_doodles"&gt;@tea_doodles&lt;/a&gt; , &lt;a href="https://www.instagram.com/0mesant"&gt;@0mesant&lt;/a&gt; , &lt;a href="https://www.instagram.com/gushfroot"&gt;@gushfroot&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thanks for making it real; you truly are &lt;em&gt;Dimensional&lt;/em&gt; .&lt;/p&gt;</description></item><item><title>Millennium Whoop</title><link>https://millennium-whoop.github.io/aetherway/art/community/mw/</link><pubDate>Tue, 14 Oct 2025 00:00:00 +0000</pubDate><dc:creator>Aetherway</dc:creator><guid isPermaLink="false">artcommunitymw</guid><description>&lt;p&gt;Millennium Whoop is kind of my mascot. She has been with me since the beginning of my journey in publishing my work on the internet, back when the &lt;em&gt;Aetherway&lt;/em&gt; project was still just a glimmer in my eye. Find more about Millennium Whoop &lt;a href="epic/characters/millennium-whoop/"&gt;here&lt;/a&gt; .&lt;/p&gt;
+&lt;p&gt;Thanks for making it real; you truly are &lt;em&gt;Dimensional&lt;/em&gt; .&lt;/p&gt;</description></item><item><title>Links</title><link>https://millennium-whoop.github.io/aetherway/buttons/</link><pubDate>Tue, 14 Oct 2025 00:00:00 +0000</pubDate><dc:creator>Aetherway</dc:creator><guid isPermaLink="false">buttons</guid><description>&lt;p&gt;bestie〜&lt;/p&gt;
+&lt;p&gt;my world ＆ urs・・・ linked〜&lt;/p&gt;
+&lt;p&gt;u did ur side already〜？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://millennium-whoop.github.io/aetherway/connect/"&gt;tell me&lt;/a&gt; ne〜&lt;/p&gt;
+&lt;p&gt;i’ll sync ２〜 (〃▽〃)♡&lt;/p&gt;
+&lt;div class="my-button-wrapper"&gt;
+&lt;a href="https://millennium-whoop.github.io/aetherway/" target="_blank" rel="noopener"&gt;&lt;img src="https://millennium-whoop.github.io/aetherway/buttons/88x31_01.gif" alt="Aetherway" width="88" height="31" style="image-rendering: pixelated;"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;a href="https://millennium-whoop.github.io/aetherway/" target="_blank"&amp;gt;
+&amp;lt;img src="https://aetherway.neocities.org/88x31_01.gif" alt="Aetherway" width="88" height="31" style="image-rendering: pixelated;"&amp;gt;
+&amp;lt;/a&amp;gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;script&gt;
+document.addEventListener("DOMContentLoaded", () =&gt; {
+document.querySelectorAll("pre").forEach((pre) =&gt; {
+const wrapper = document.createElement("div");
+wrapper.className = "code-block-wrapper";
+const button = document.createElement("button");
+button.innerText = "Copy";
+button.className = "copy-btn sys7";
+button.addEventListener("click", () =&gt; {
+const code = pre.querySelector("code").textContent;
+navigator.clipboard.writeText(code);
+button.innerText = "Copied!";
+setTimeout(() =&gt; (button.innerText = "Copy"), 2000);
+});
+pre.parentNode.insertBefore(wrapper, pre);
+wrapper.appendChild(pre);
+wrapper.appendChild(button);
+});
+});
+&lt;/script&gt;
+&lt;p&gt;hotlinking is ｏｋ〜&lt;/p&gt;</description></item><item><title>Millennium Whoop</title><link>https://millennium-whoop.github.io/aetherway/art/community/mw/</link><pubDate>Tue, 14 Oct 2025 00:00:00 +0000</pubDate><dc:creator>Aetherway</dc:creator><guid isPermaLink="false">artcommunitymw</guid><description>&lt;p&gt;Millennium Whoop is kind of my mascot. She has been with me since the beginning of my journey in publishing my work on the internet, back when the &lt;em&gt;Aetherway&lt;/em&gt; project was still just a glimmer in my eye. Find more about Millennium Whoop &lt;a href="epic/characters/millennium-whoop/"&gt;here&lt;/a&gt; .&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://millennium-whoop.github.io/aetherway/images/community/mw/doresuaan.webp" alt="MW by Doresuaan"&gt;&lt;/p&gt;
 &lt;p&gt;By &lt;a href="https://toyhou.se/Doresuaan"&gt;Doresuaan&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://millennium-whoop.github.io/aetherway/images/community/mw/f1lthybra1nz.webp" alt="MW by f1lthybra1nz"&gt;&lt;/p&gt;
@@ -1122,35 +1153,4 @@ View Card
 &lt;div class="card-wrapper crt white-shadow"&gt;
 &lt;p class="collected-tag"&gt;
 u found hidden card ne〜！！
-&lt;/p&gt;</description></item><item><title>yabai portal time、 ne〜！</title><link>https://millennium-whoop.github.io/aetherway/buttons/</link><pubDate>Tue, 14 Oct 2025 00:00:00 +0000</pubDate><dc:creator>Aetherway</dc:creator><guid isPermaLink="false">buttons</guid><description>&lt;p&gt;bestie〜&lt;/p&gt;
-&lt;p&gt;my world ＆ urs・・・ linked〜&lt;/p&gt;
-&lt;p&gt;u did ur side already〜？&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://millennium-whoop.github.io/aetherway/connect/"&gt;tell me&lt;/a&gt; ne〜&lt;/p&gt;
-&lt;p&gt;i’ll sync ２〜 (〃▽〃)♡&lt;/p&gt;
-&lt;div class="my-button-wrapper"&gt;
-&lt;a href="https://millennium-whoop.github.io/aetherway/" target="_blank" rel="noopener"&gt;&lt;img src="https://millennium-whoop.github.io/aetherway/buttons/88x31_01.gif" alt="Aetherway" width="88" height="31" style="image-rendering: pixelated;"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;pre&gt;&lt;code&gt;&amp;lt;a href="https://millennium-whoop.github.io/aetherway/" target="_blank"&amp;gt;
-&amp;lt;img src="https://aetherway.neocities.org/88x31_01.gif" alt="Aetherway" width="88" height="31" style="image-rendering: pixelated;"&amp;gt;
-&amp;lt;/a&amp;gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;script&gt;
-document.addEventListener("DOMContentLoaded", () =&gt; {
-document.querySelectorAll("pre").forEach((pre) =&gt; {
-const wrapper = document.createElement("div");
-wrapper.className = "code-block-wrapper";
-const button = document.createElement("button");
-button.innerText = "Copy";
-button.className = "copy-btn sys7";
-button.addEventListener("click", () =&gt; {
-const code = pre.querySelector("code").textContent;
-navigator.clipboard.writeText(code);
-button.innerText = "Copied!";
-setTimeout(() =&gt; (button.innerText = "Copy"), 2000);
-});
-pre.parentNode.insertBefore(wrapper, pre);
-wrapper.appendChild(pre);
-wrapper.appendChild(button);
-});
-});
-&lt;/script&gt;
-&lt;p&gt;hotlinking is ｏｋ〜&lt;/p&gt;</description></item></channel></rss>
+&lt;/p&gt;</description></item></channel></rss>

@@ -561,6 +561,10 @@ p:empty {
     margin-top: -.5rem;
 }
 
+.p5Canvas {
+    margin-top: 1rem;
+}
+
 #home-widget-generator img {
   position: absolute;
   top: 50%;
